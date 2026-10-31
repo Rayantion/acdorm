@@ -1,0 +1,2978 @@
+{
+ "updated": "2026-10-30",
+ "source": "https://script.google.com/a/macros/gms.tcu.edu.tw/s/AKfycbwvsUUhKzYat6d7L7g3g3KLmVs6UB5eAqoWxkvzguy4vyI8P84SfUD85KJcyTQjfocwzg/exec",
+ "title": "建國、介仁校區・妙膳廳 115年11月菜單",
+ "meals": {
+  "lunch": {
+   "start": "11:20",
+   "end": "13:00"
+  },
+  "dinner": {
+   "start": "17:00",
+   "end": "18:30"
+  }
+ },
+ "days": [
+  {
+   "date": "2026-11-02",
+   "lunch": {
+    "kcal": 729,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 5.2
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 2
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 2
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "糙米白飯",
+      "en": "Brown & white rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "花生鷹嘴豆一口乾",
+      "en": "Peanut, chickpea & bite-size dried tofu"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "五香滷蛋",
+      "en": "Five-spice braised egg"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "香炒什菇白菜",
+      "en": "Mixed mushroom & napa cabbage stir-fry"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "青江菜",
+      "en": "Bok choy"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "海芽金菇腐絲湯",
+      "en": "Wakame, enoki & tofu strip soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   },
+   "dinner": {
+    "kcal": 747.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 5.5
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 2
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 1
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "糙米白飯",
+      "en": "Brown & white rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "椒麻豆腐",
+      "en": "Sichuan-pepper tofu"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "香酥餘",
+      "en": "Crispy veggie fish"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "韓式涼拌粉絲黃豆芽",
+      "en": "Korean-style glass noodle & soybean sprout salad"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "地瓜葉",
+      "en": "Sweet potato leaves"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "台式玉米濃湯",
+      "en": "Taiwanese-style corn chowder"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-03",
+   "lunch": {
+    "kcal": 751.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 5.2
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 2
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 2
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "花蓮黑米飯",
+      "en": "Hualien black rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "麻婆豆腐",
+      "en": "Mapo tofu"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "醬燒高蛋白漢堡排",
+      "en": "Glazed high-protein veggie patty"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "鵪鶉海帶什錦",
+      "en": "Quail egg & kelp medley"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "小白菜",
+      "en": "Pak choi"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "味噌蘿蔔湯",
+      "en": "Miso daikon soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   },
+   "dinner": {
+    "kcal": 782.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 6
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 2
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 1
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "炸醬鮮蔬拌麵",
+      "en": "Zhajiang noodles with fresh vegetables"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "糖醋豆包",
+      "en": "Sweet & sour tofu skin pockets"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "紅蘿蔔炒蛋",
+      "en": "Carrot scrambled egg"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "白菜滷",
+      "en": "Braised napa cabbage"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "空心菜",
+      "en": "Water spinach"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "鍋燒湯",
+      "en": "Nabeyaki-style soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-04",
+   "lunch": {
+    "kcal": 729,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 5.2
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 2
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 2
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "糙米白飯",
+      "en": "Brown & white rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "照燒鮑菇大黑乾",
+      "en": "Teriyaki king oyster mushroom & black dried tofu"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "燻香茶ㄜ洋芹",
+      "en": "Smoked veggie tea goose with celery"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "什錦沙茶高麗菜",
+      "en": "Sacha cabbage medley"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "油菜",
+      "en": "Yu choy"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "黃瓜丸子湯",
+      "en": "Cucumber & veggie ball soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   },
+   "dinner": {
+    "kcal": 722.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 6
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 1.5
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 1
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "糙米白飯",
+      "en": "Brown & white rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "三杯豆干片",
+      "en": "Three-cup dried tofu slices"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "紅燒素牛若",
+      "en": "Braised plant-based beef"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "香甜玉米粒",
+      "en": "Sweet corn kernels"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "龍鬚菜",
+      "en": "Chayote shoots"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "海芽凍腐蛋花湯",
+      "en": "Wakame, frozen tofu & egg drop soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-05",
+   "lunch": {
+    "kcal": 772.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 6
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 2
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 1.5
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "素燥油麵",
+      "en": "Oil noodles with veggie mince sauce"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "五香滷蛋",
+      "en": "Five-spice braised egg"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "可樂餅",
+      "en": "Potato croquette"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "空心菜",
+      "en": "Water spinach"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "紫菜蛋花湯",
+      "en": "Seaweed egg drop soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   },
+   "dinner": {
+    "kcal": 737.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 5
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 2
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 2
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "糙米白飯",
+      "en": "Brown & white rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "南瓜燴蛋",
+      "en": "Pumpkin & egg stew"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "豆鼓雪餘",
+      "en": "Black bean veggie cod"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "洋芹炒三鮮",
+      "en": "Celery stir-fry with three delicacies"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "小白菜",
+      "en": "Pak choi"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "枸杞冬瓜湯",
+      "en": "Goji & winter melon soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-06",
+   "lunch": {
+    "kcal": 728,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 5.4
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 1.8
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 2
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "糙米白飯",
+      "en": "Brown & white rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "蜜汁燒豆干",
+      "en": "Honey-glazed dried tofu"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "宮保G丁",
+      "en": "Kung pao veggie chicken"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "奶匯白菜(撒甜豆)",
+      "en": "Creamy napa cabbage (with sweet peas)"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "青江菜",
+      "en": "Bok choy"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "紅豆薏仁湯",
+      "en": "Red bean & Job's tears sweet soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   },
+   "dinner": {
+    "kcal": 792.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 6
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 1.8
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 2
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "水餃",
+      "en": "Boiled dumplings"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "醬燒高蛋白漢堡排",
+      "en": "Glazed high-protein veggie patty"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "家常豆腐",
+      "en": "Home-style tofu"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "香滷海帶結",
+      "en": "Braised kelp knots"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "青江菜",
+      "en": "Bok choy"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "瓠瓜蛋花湯",
+      "en": "Bottle gourd egg drop soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-09",
+   "lunch": {
+    "kcal": 723,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 5.4
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 1.8
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 1.8
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "糙米白飯",
+      "en": "Brown & white rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "客家小炒",
+      "en": "Hakka-style stir-fry"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "紅燒素牛若",
+      "en": "Braised plant-based beef"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "培根銀芽",
+      "en": "Bean sprouts with veggie bacon"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "芥藍菜",
+      "en": "Chinese kale (gai lan)"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "海芽蛋花湯",
+      "en": "Wakame egg drop soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   },
+   "dinner": {
+    "kcal": 770,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 6
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 1.5
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 2
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "糙米白飯",
+      "en": "Brown & white rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "素鬆豆腐",
+      "en": "Tofu with vegetarian floss"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "菜圃炒蛋",
+      "en": "Preserved radish omelette"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "茄子天婦羅",
+      "en": "Eggplant tempura"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "莧菜",
+      "en": "Amaranth greens"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "關東煮",
+      "en": "Oden"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-10",
+   "lunch": {
+    "kcal": 753.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 5.3
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 2
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 1.8
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "有機薑黃飯",
+      "en": "Organic turmeric rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "椰香咖哩素若",
+      "en": "Coconut curry with plant-based meat"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "綜合炸物",
+      "en": "Assorted fried snacks"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "香炒鮑菇高麗菜",
+      "en": "King oyster mushroom & cabbage stir-fry"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "地瓜葉",
+      "en": "Sweet potato leaves"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "芹香豆腐蛋花湯",
+      "en": "Celery, tofu & egg drop soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   },
+   "dinner": {
+    "kcal": 772.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 6
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 2
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 1.5
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "榨菜炒麵",
+      "en": "Fried noodles with pickled mustard"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "滷蛋",
+      "en": "Braised egg"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "椒麻豆乾",
+      "en": "Sichuan-pepper dried tofu"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "紅燒冬瓜素若",
+      "en": "Braised winter melon with plant-based meat"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "紅鳳菜",
+      "en": "Okinawan spinach"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "白菜滷湯",
+      "en": "Braised napa cabbage soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-11",
+   "lunch": {
+    "kcal": 765.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 5.4
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 2
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 2
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "糙米白飯",
+      "en": "Brown & white rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "五更長旺",
+      "en": "Spicy Sichuan-style veggie stew"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "紅絲南瓜炒蛋",
+      "en": "Pumpkin & carrot shreds with egg"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "燻香豆芽",
+      "en": "Smoky bean sprouts"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "青江菜",
+      "en": "Bok choy"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "素羹湯",
+      "en": "Vegetarian thick soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   },
+   "dinner": {
+    "kcal": 778.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 5.8
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 1.8
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 2
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "糙米白飯",
+      "en": "Brown & white rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "糖醋豆腸",
+      "en": "Sweet & sour tofu skin rolls"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "素G塊",
+      "en": "Veggie chicken nuggets"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "香炒腐乳高麗菜",
+      "en": "Cabbage stir-fried with fermented tofu"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "龍鬚菜",
+      "en": "Chayote shoots"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "紫菜鮮蔬湯",
+      "en": "Seaweed & vegetable soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-12",
+   "lunch": {
+    "kcal": 757.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 6
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 1.5
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 1.5
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "握壽司（中學）/白醬義大利麵（小學）",
+      "en": "Nigiri sushi (middle school) / Cream sauce pasta (primary school)"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "滷蛋",
+      "en": "Braised egg"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "三角薯餅",
+      "en": "Hash brown triangles"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "地瓜葉（小學）",
+      "en": "Sweet potato leaves (primary school)"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "檸檬愛玉甜湯",
+      "en": "Lemon aiyu jelly sweet soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   },
+   "dinner": {
+    "kcal": null,
+    "groups": [],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "以現場供餐菜色為主",
+      "en": "Dishes as served on site"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-13",
+   "lunch": {
+    "kcal": null,
+    "groups": [],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "以現場供餐菜色為主",
+      "en": "Dishes as served on site"
+     }
+    ]
+   },
+   "dinner": {
+    "kcal": null,
+    "groups": [],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "以現場供餐菜色為主",
+      "en": "Dishes as served on site"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-16",
+   "lunch": {
+    "kcal": 765.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 5.4
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 2
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 2
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "糙米白飯",
+      "en": "Brown & white rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "素燥油腐",
+      "en": "Fried tofu with veggie mince sauce"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "玉米辣丁炒蛋",
+      "en": "Scrambled egg with corn & diced chili"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "榨香豆干銀芽",
+      "en": "Pickled mustard, dried tofu & bean sprouts"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "芥藍菜",
+      "en": "Chinese kale (gai lan)"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "翡翠蛋花羹",
+      "en": "Jade greens & egg thick soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   },
+   "dinner": {
+    "kcal": 780,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 6
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 1.8
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 1.5
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "糙米白飯",
+      "en": "Brown & white rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "蒸蛋",
+      "en": "Steamed egg custard"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "藥膳魯黑乾",
+      "en": "Herbal braised black dried tofu"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "香酥餃",
+      "en": "Crispy fried dumplings"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "地瓜葉",
+      "en": "Sweet potato leaves"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "海芽豆腐蛋花湯",
+      "en": "Wakame, tofu & egg drop soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-17",
+   "lunch": {
+    "kcal": 751.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 5.2
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 2
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 2
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "花蓮黑米飯",
+      "en": "Hualien black rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "糖醋什蔬拌烤麩",
+      "en": "Sweet & sour vegetables with wheat gluten"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "花芝卷",
+      "en": "Veggie squid rolls"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "塔香海茸",
+      "en": "Basil-scented bull kelp"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "小白菜",
+      "en": "Pak choi"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "冬瓜素香湯",
+      "en": "Winter melon vegetarian soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   },
+   "dinner": {
+    "kcal": 750,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 5.5
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 2
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 2
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "炒板條",
+      "en": "Stir-fried flat rice noodles"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "南瓜炒蛋",
+      "en": "Pumpkin stir-fried with egg"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "紅燒油豆腐",
+      "en": "Braised fried tofu"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "什錦高麗菜",
+      "en": "Cabbage medley"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "小白菜",
+      "en": "Pak choi"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "鹹菜素ㄚ湯",
+      "en": "Pickled mustard greens & veggie duck soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-18",
+   "lunch": {
+    "kcal": 751.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 5.2
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 2
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 2
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "糙米白飯",
+      "en": "Brown & white rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "家常豆腸",
+      "en": "Home-style tofu skin rolls"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "藥膳滷蛋",
+      "en": "Herbal braised egg"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "蛋酥白菜魯",
+      "en": "Braised napa cabbage with crispy egg"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "青江菜",
+      "en": "Bok choy"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "紫菜百頁湯",
+      "en": "Seaweed & layered tofu soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   },
+   "dinner": {
+    "kcal": 782.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 6
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 2
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 1
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "糙米白飯",
+      "en": "Brown & white rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "荷包蛋",
+      "en": "Fried egg"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "香酥若",
+      "en": "Crispy plant-based meat"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "筍乾皮絲",
+      "en": "Dried bamboo shoots with tofu skin strips"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "青江菜",
+      "en": "Bok choy"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "鮮蔬玉米湯",
+      "en": "Vegetable & corn soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-19",
+   "lunch": {
+    "kcal": 745,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 6
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 1.5
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 1
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "古早味炒米粉",
+      "en": "Old-style fried rice vermicelli"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "五香豆干",
+      "en": "Five-spice dried tofu"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "醬燒高蛋白漢堡排",
+      "en": "Glazed high-protein veggie patty"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "油菜",
+      "en": "Yu choy"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "酸辣湯",
+      "en": "Hot & sour soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   },
+   "dinner": {
+    "kcal": 792.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 6
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 1.8
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 2
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "松露蕈菇時蔬義大利麵",
+      "en": "Truffle mushroom & vegetable pasta"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "薯條+G塊",
+      "en": "Fries + veggie chicken nuggets"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "田園花椰菜",
+      "en": "Garden cauliflower medley"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "馬鈴薯蛋沙拉",
+      "en": "Potato & egg salad"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "油菜",
+      "en": "Yu choy"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "玉米濃湯+甜點",
+      "en": "Corn chowder + dessert"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-20",
+   "lunch": {
+    "kcal": 758.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 5.3
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 2
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 2
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "糙米白飯",
+      "en": "Brown & white rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "炸醬素燥油丁",
+      "en": "Zhajiang veggie mince with fried tofu cubes"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "玉米洋芋燴蛋",
+      "en": "Corn, potato & egg stew"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "香腸拌高麗菜",
+      "en": "Cabbage with veggie sausage"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "芥藍菜",
+      "en": "Chinese kale (gai lan)"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "冬瓜仙草湯",
+      "en": "Winter melon & grass jelly sweet soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   },
+   "dinner": {
+    "kcal": 737.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 5.5
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 2
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 1.5
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "糙米白飯",
+      "en": "Brown & white rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "酸菜麵腸",
+      "en": "Pickled mustard greens with gluten rolls"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "胡瓜三絲",
+      "en": "Stir-fried cucumber with mixed shreds"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "酥炸綜合",
+      "en": "Crispy fried platter"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "地瓜葉",
+      "en": "Sweet potato leaves"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "紫菜蛋花湯",
+      "en": "Seaweed egg drop soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-23",
+   "lunch": {
+    "kcal": 751.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 5.2
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 2
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 2
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "糙米白飯",
+      "en": "Brown & white rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "五香豆干車輪",
+      "en": "Five-spice dried tofu wheels"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "蒸蛋",
+      "en": "Steamed egg custard"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "叉燒高麗菜",
+      "en": "Cabbage with veggie char siu"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "地瓜葉",
+      "en": "Sweet potato leaves"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "味噌豆腐湯",
+      "en": "Miso tofu soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   },
+   "dinner": {
+    "kcal": 768.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 5.8
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 2
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 1
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "糙米白飯",
+      "en": "Brown & white rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "五香滷蛋",
+      "en": "Five-spice braised egg"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "黑胡椒素排",
+      "en": "Black pepper veggie cutlet"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "椰香咖哩",
+      "en": "Coconut curry"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "莧菜",
+      "en": "Amaranth greens"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "玉米濃湯",
+      "en": "Corn chowder"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-24",
+   "lunch": {
+    "kcal": 760.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 5.4
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 2
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 1.8
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "有機薑黃飯",
+      "en": "Organic turmeric rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "元氣紅藜毛豆乾丁",
+      "en": "Red quinoa, edamame & diced dried tofu"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "涼拌黃芽干絲",
+      "en": "Cold soybean sprouts & shredded dried tofu"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "味噌蘿蔔煮",
+      "en": "Miso-simmered daikon"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "青江菜",
+      "en": "Bok choy"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "紅棗黃瓜湯",
+      "en": "Red date & cucumber soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   },
+   "dinner": {
+    "kcal": 760,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 6
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 2
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 1
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "素燥油麵",
+      "en": "Oil noodles with veggie mince sauce"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "皮蛋豆腐",
+      "en": "Century egg tofu"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "絲瓜炒蛋",
+      "en": "Luffa with scrambled egg"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "香滷海帶油腐",
+      "en": "Braised kelp & fried tofu"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "龍鬚菜",
+      "en": "Chayote shoots"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "蔬菜湯",
+      "en": "Vegetable soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "lunch": {
+    "kcal": 758.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 5.3
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 2
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 2
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "糙米白飯",
+      "en": "Brown & white rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "皮蛋豆腐煲",
+      "en": "Century egg tofu casserole"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "紅燒素牛若",
+      "en": "Braised plant-based beef"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "筍香白菜滷",
+      "en": "Braised napa cabbage with bamboo shoots"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "油菜",
+      "en": "Yu choy"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "紫菜蛋花湯",
+      "en": "Seaweed egg drop soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   },
+   "dinner": {
+    "kcal": 702.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 5
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 2
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 1.5
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "糙米白飯",
+      "en": "Brown & white rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "番茄炒蛋",
+      "en": "Tomato scrambled eggs"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "香蒸茶ㄜ",
+      "en": "Steamed veggie tea goose"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "椒香毛豆仁",
+      "en": "Peppery edamame"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "空心菜",
+      "en": "Water spinach"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "素排古冬瓜湯",
+      "en": "Winter melon soup with veggie ribs"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-26",
+   "lunch": {
+    "kcal": 780,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 6
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 1.8
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 1.5
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "炒烏龍麵",
+      "en": "Stir-fried udon"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "五香滷蛋",
+      "en": "Five-spice braised egg"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "綜合炸物",
+      "en": "Assorted fried snacks"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "小白菜",
+      "en": "Pak choi"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "沙茶素羹湯",
+      "en": "Sacha vegetarian thick soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   },
+   "dinner": {
+    "kcal": 747.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 5.5
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 2
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 1
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "糙米白飯",
+      "en": "Brown & white rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "香滷大黑乾(切片)",
+      "en": "Braised black dried tofu (sliced)"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "南洋咖哩素若",
+      "en": "Southeast Asian curry with plant-based meat"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "地瓜球",
+      "en": "Sweet potato balls"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "油菜",
+      "en": "Yu choy"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "麻油藥膳湯",
+      "en": "Sesame-oil herbal soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-27",
+   "lunch": {
+    "kcal": 779.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 5.6
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 2
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 2
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "糙米白飯",
+      "en": "Brown & white rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "番茄燴蛋",
+      "en": "Tomato & egg stew"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "香菇素燥百頁",
+      "en": "Shiitake veggie mince with layered tofu"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "腊片高麗菜",
+      "en": "Cabbage with veggie cured meat"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "芥藍菜",
+      "en": "Chinese kale (gai lan)"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "綠豆薏仁湯",
+      "en": "Mung bean & Job's tears sweet soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   },
+   "dinner": {
+    "kcal": 722.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 5.5
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 1.8
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 1.5
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "糙米白飯",
+      "en": "Brown & white rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "泡菜豆腐",
+      "en": "Kimchi tofu"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "西芹燻鴨",
+      "en": "Celery with smoked veggie duck"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "酥炸什錦",
+      "en": "Assorted crispy fritters"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "小白菜",
+      "en": "Pak choi"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "紫菜蛋花湯",
+      "en": "Seaweed egg drop soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   }
+  },
+  {
+   "date": "2026-11-30",
+   "lunch": {
+    "kcal": 758.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 5.3
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 2
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 2
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "糙米白飯",
+      "en": "Brown & white rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "海苔香鬆豆腐",
+      "en": "Tofu with seaweed furikake"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "培根綠豆芽",
+      "en": "Mung bean sprouts with veggie bacon"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "什錦酥炸",
+      "en": "Assorted crispy fritters"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "地瓜葉",
+      "en": "Sweet potato leaves"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "藥膳麻油蔬菜湯",
+      "en": "Herbal sesame-oil vegetable soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   },
+   "dinner": {
+    "kcal": 792.5,
+    "groups": [
+     {
+      "key": "grains",
+      "zh": "穀",
+      "servings": 6
+     },
+     {
+      "key": "protein",
+      "zh": "豆",
+      "servings": 1.8
+     },
+     {
+      "key": "veg",
+      "zh": "蔬",
+      "servings": 2
+     },
+     {
+      "key": "oils",
+      "zh": "油",
+      "servings": 3.5
+     },
+     {
+      "key": "fruit",
+      "zh": "果",
+      "servings": 0.5
+     }
+    ],
+    "dishes": [
+     {
+      "type": "staple",
+      "label": "主食",
+      "zh": "糙米白飯",
+      "en": "Brown & white rice"
+     },
+     {
+      "type": "main",
+      "label": "主菜",
+      "zh": "紅藜毛豆乾丁",
+      "en": "Red quinoa, edamame & diced dried tofu"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "茶葉蛋",
+      "en": "Tea egg"
+     },
+     {
+      "type": "side",
+      "label": "副菜",
+      "zh": "鮮菇大白菜",
+      "en": "Mushroom & napa cabbage"
+     },
+     {
+      "type": "veg",
+      "label": "蔬菜",
+      "zh": "地瓜葉",
+      "en": "Sweet potato leaves"
+     },
+     {
+      "type": "soup",
+      "label": "湯",
+      "zh": "酸辣湯",
+      "en": "Hot & sour soup"
+     },
+     {
+      "type": "fruit",
+      "label": "水果",
+      "zh": "時令",
+      "en": "Seasonal fruit"
+     }
+    ]
+   }
+  }
+ ]
+}

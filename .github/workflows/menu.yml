@@ -1,0 +1,58 @@
+name: Update cafeteria menu
+
+# Refreshes data/menu.json from the dining hall's Apps Script page every morning
+# and keeps the generated English page (en/index.html) in sync with index.html.
+# Each commit it pushes to main triggers a normal Vercel production deploy.
+on:
+  schedule:
+    - cron: "17 22 * * *" # 06:17 Taiwan time
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - index.html
+      - seo/**
+      - locales/en.js
+      - scripts/build_en.py
+
+permissions:
+  contents: write
+
+concurrency:
+  group: menu-update
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      # Always build from the tip of main (not the triggering SHA or a dispatched branch),
+      # so serialized runs never commit stale output or push another branch to main
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+
+      - name: Fetch and translate the menu
+        if: github.event_name != 'push'
+        run: python scripts/fetch_menu.py
+
+      - name: Build the English page
+        run: python scripts/build_en.py
+
+      - name: Commit changes
+        run: |
+          git add data/ en/index.html sitemap.xml
+          if git diff --cached --quiet; then
+            echo "Nothing changed"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore(menu): refresh cafeteria menu and English page"
+          git pull --rebase origin main
+          git push origin HEAD:main

@@ -4,37 +4,97 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <meta name="description" content="即時查詢慈濟大學介仁校區宿舍冷氣電費餘額與校車時刻表。支援慈濟巴士、TzuChi bus schedule查詢，男女宿舍冷氣查詢，簡單快速輸入房號即可查詢。介仁冷氣、宿舍冷氣餘額、TCU dormitory air conditioning credits" />
-    <meta name="keywords" content="介仁冷氣, 冷氣查詢, 宿舍冷氣, 介仁校區, TCU宿舍, 冷氣餘額, 空調, AC credits, 慈濟巴士, 慈濟大學校車, 慈濟校車時刻表, TzuChi bus schedule, Tzu Chi University bus, 慈大校車, 介仁校車, 東大, Tunghai, 東海大學, air conditioning credits">
-    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-    <meta name="language" content="zh-TW, en">
-    <meta name="author" content="TCU Dormitory Management">
 
     <!-- Content Security Policy -->
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.tailwindcss.com 'unsafe-inline'; style-src 'self' 'unsafe-inline'; connect-src 'self' https://api.cors.lol https://api.codetabs.com https://api.allorigins.win https://corsproxy.io https://docs.google.com https://*.googleusercontent.com https://acdorm.pres26aaron.workers.dev https://ac-proxy.pres26aaron.workers.dev http://203.72.75.10:808; img-src 'self' data:;">
 
-    <!-- Open Graph Meta Tags for Social Sharing & SEO -->
+    <!-- SEO:START (zh-TW). scripts/build_en.py swaps this block for seo/head.en.html to build /en/index.html -->
+    <title>介仁冷氣餘額查詢・慈濟校車時刻表・妙膳廳菜單</title>
+    <meta name="description" content="慈濟大學介仁校區學生的免費生活工具：輸入房號即時查詢宿舍冷氣餘額，查看中央、介仁、建國校區校車時刻與下一班倒數，以及妙膳廳每日午餐、晚餐蔬食菜單與熱量，中英雙語。">
+    <meta name="keywords" content="介仁冷氣, 宿舍冷氣餘額, 冷氣查詢, 慈濟大學校車, 慈濟校車時刻表, 慈大校車, 介仁校車, 妙膳廳, 妙膳廳菜單, 慈濟大學菜單, 慈大學餐, 介仁校區, 建國校區, TCU">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="author" content="Rayantion">
+    <link rel="canonical" href="https://jieren.my.id/">
+    <link rel="alternate" hreflang="zh-TW" href="https://jieren.my.id/">
+    <link rel="alternate" hreflang="en" href="https://jieren.my.id/en/">
+    <link rel="alternate" hreflang="x-default" href="https://jieren.my.id/">
+
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://www.jieren.my.id/">
-    <meta property="og:title" content="介仁冷氣查詢 | 慈濟大學校車時刻表 | 宿舍空調餘額查詢系統">
-    <meta property="og:description" content="即時查詢慈濟大學介仁校區宿舍冷氣電費餘額與慈濟校車時刻表。支援慈濟巴士查詢、TzuChi bus schedule、男女宿舍冷氣查詢，快速便捷的校園服務。">
+    <meta property="og:site_name" content="AC Status Portal">
+    <meta property="og:url" content="https://jieren.my.id/">
+    <meta property="og:title" content="介仁冷氣查詢・慈濟校車時刻表・妙膳廳菜單">
+    <meta property="og:description" content="一站查詢介仁宿舍冷氣餘額、慈濟大學校車下一班，以及妙膳廳今日午餐與晚餐菜單。">
+    <meta property="og:image" content="https://jieren.my.id/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
     <meta property="og:locale" content="zh_TW">
     <meta property="og:locale:alternate" content="en_US">
-    
-    <!-- Twitter Card Meta Tags -->
-    <meta name="twitter:card" content="summary">
-    <meta name="twitter:title" content="介仁冷氣查詢 | 慈濟校車時刻表 | AC Status Portal">
-    <meta name="twitter:description" content="即時查詢宿舍冷氣電費餘額與慈濟巴士時刻表 - Instantly check AC credits &amp; TzuChi bus schedule">
-    
-    <!-- Alternate Language Links for SEO -->
-    <link rel="alternate" hreflang="zh-TW" href="https://www.jieren.my.id/?lang=zh">
-    <link rel="alternate" hreflang="en" href="https://www.jieren.my.id/?lang=en">
-    <link rel="alternate" hreflang="x-default" href="https://www.jieren.my.id/">
-    
-    <!-- Canonical URL -->
-    <link rel="canonical" href="https://www.jieren.my.id/">
-    
-    <title>介仁冷氣查詢 | 慈濟校車時刻表 | AC Status Portal - 宿舍空調餘額與慈濟巴士查詢</title>
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="介仁冷氣查詢・慈濟校車時刻表・妙膳廳菜單">
+    <meta name="twitter:description" content="一站查詢介仁宿舍冷氣餘額、慈濟大學校車下一班，以及妙膳廳今日午餐與晚餐菜單。">
+    <meta name="twitter:image" content="https://jieren.my.id/og-image.png">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "介仁冷氣查詢・慈濟校車時刻表・妙膳廳菜單",
+        "alternateName": "AC Status Portal",
+        "description": "慈濟大學介仁校區學生的免費生活工具：宿舍冷氣餘額查詢、慈濟校車時刻表，以及妙膳廳每日蔬食菜單（中英雙語）。",
+        "url": "https://jieren.my.id/",
+        "inLanguage": "zh-TW",
+        "applicationCategory": "UtilityApplication",
+        "operatingSystem": "Any",
+        "browserRequirements": "Requires a modern web browser. Works on desktop and mobile.",
+        "isAccessibleForFree": true,
+        "author": {
+            "@type": "Person",
+            "name": "Rayantion",
+            "email": "aaron@jieren.my.id",
+            "url": "https://github.com/Rayantion/acdorm"
+        },
+        "about": {
+            "@type": "CollegeOrUniversity",
+            "name": "慈濟大學",
+            "alternateName": ["Tzu Chi University", "TCU", "慈大"],
+            "url": "https://www.tcu.edu.tw"
+        },
+        "sameAs": [
+            "https://github.com/Rayantion/acdorm"
+        ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "BusTrip",
+        "name": "慈濟大學校車時刻表 | TzuChi University Bus Schedule",
+        "description": "慈濟大學校車時刻表，包含中央校區、介仁校區、建國校區之間的巴士班次。",
+        "provider": {
+            "@type": "CollegeOrUniversity",
+            "name": "慈濟大學 | Tzu Chi University",
+            "url": "https://www.tcu.edu.tw"
+        },
+        "departureStation": {
+            "@type": "BusStation",
+            "name": "慈濟大學介仁校區",
+            "address": "花蓮縣花蓮市介仁街"
+        },
+        "arrivalStation": {
+            "@type": "BusStation",
+            "name": "慈濟大學中央校區",
+            "address": "花蓮縣花蓮市中央路"
+        },
+        "offers": {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "TWD",
+            "description": "免費校車服務"
+        }
+    }
+    </script>
+    <!-- SEO:END -->
+
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml"
         href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233b82f6' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><line x1='2' y1='12' x2='22' y2='12'/><line x1='12' y1='2' x2='12' y2='22'/><path d='m20 16-4-4 4-4'/><path d='m4 8 4 4-4 4'/><path d='m16 4-4 4-4-4'/><path d='m8 20 4-4 4 4'/></svg>">
@@ -59,160 +119,7 @@
             }
         }
     </script>
-    <style>
-        /* Hide scrollbar for cleaner look */
-        ::-webkit-scrollbar {
-            width: 8px;
-        }
-
-        ::-webkit-scrollbar-track {
-            background: transparent;
-        }
-
-        ::-webkit-scrollbar-thumb {
-            background: #cbd5e1;
-            border-radius: 4px;
-        }
-
-        .dark ::-webkit-scrollbar-thumb {
-            background: #475569;
-        }
-
-        #bg-canvas {
-            position: fixed;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            pointer-events: none;
-            z-index: 0;
-            transition: opacity 1s ease;
-            opacity: 0.8;
-        }
-    </style>
-
-    <!-- JSON-LD Structured Data -->
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "WebApplication",
-        "name": "介仁冷氣查詢 | 慈濟校車時刻表 | AC Status Portal",
-        "description": "即時查詢慈濟大學介仁校區宿舍冷氣電費餘額與慈濟校車時刻表。支援慈濟巴士查詢、TzuChi bus schedule、男女宿舍冷氣查詢。",
-        "url": "https://www.jieren.my.id/",
-        "applicationCategory": "UtilityApplication",
-        "operatingSystem": "Any",
-        "browserRequirements": "Requires a modern web browser. Works on desktop and mobile.",
-        "author": {
-            "@type": "Person",
-            "name": "Rayantion",
-            "email": "aaron@jieren.my.id",
-            "url": "https://github.com/Rayantion/acdorm"
-        },
-        "sameAs": [
-            "https://github.com/Rayantion/acdorm"
-        ]
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": [
-            {
-                "@type": "Question",
-                "name": "如何查詢宿舍冷氣餘額？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "在首頁輸入房間號碼（例如 A201），選擇男女宿舍後點擊「查詢冷氣餘額」即可即時查看冷氣電費剩餘金額。"
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "如何查詢慈濟校車時刻表？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "在首頁點擊「顯示校車時刻」即可查看慈濟大學介仁校區的校車時刻表，包含中央校區、介仁校區、建國校區之間的巴士班次。支援查詢慈濟巴士、TzuChi bus schedule。"
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "這個系統支援哪些宿舍？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "目前僅支援慈濟大學介仁校區的男女宿舍冷氣餘額查詢，同時提供慈濟大學校車時刻表查詢服務。"
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "查詢不到我的房間怎麼辦？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "請確認房號格式正確（例：A201）。若仍查不到，可能是房間尚未註冊於系統中。請聯絡宿舍管理員或發送電子郵件至 aaron@jieren.my.id。"
-                }
-            },
-            {
-                "@type": "Question",
-                "name": "這個服務免費嗎？",
-                "acceptedAnswer": {
-                    "@type": "Answer",
-                    "text": "是的，介仁冷氣查詢系統完全免費，專為慈濟大學介仁校區住宿學生提供。"
-                }
-            }
-        ]
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "BusTrip",
-        "name": "慈濟大學校車時刻表 | TzuChi University Bus Schedule",
-        "description": "慈濟大學介仁校區校車時刻表，包含中央校區、介仁校區、建國校區之間的巴士班次。支援查詢慈濟巴士、TzuChi bus schedule、介仁校車。",
-        "provider": {
-            "@type": "Organization",
-            "name": "慈濟大學 | Tzu Chi University",
-            "url": "https://www.tcu.edu.tw"
-        },
-        "departureStation": {
-            "@type": "BusStation",
-            "name": "慈濟大學介仁校區",
-            "address": "花蓮縣花蓮市介仁街"
-        },
-        "arrivalStation": {
-            "@type": "BusStation",
-            "name": "慈濟大學中央校區",
-            "address": "花蓮縣花蓮市中央路"
-        },
-        "offers": {
-            "@type": "Offer",
-            "price": "0",
-            "priceCurrency": "TWD",
-            "description": "免費校車服務"
-        }
-    }
-    </script>
-    <script type="application/ld+json">
-    {
-        "@context": "https://schema.org",
-        "@type": "Organization",
-        "name": "慈濟大學 | Tzu Chi University",
-        "alternateName": ["TCU", "TzuChi University", "慈濟大學", "慈大"],
-        "url": "https://www.tcu.edu.tw",
-        "sameAs": [
-            "https://www.tcu.edu.tw",
-            "https://www.facebook.com/tcuhualien"
-        ],
-        "areaServed": {
-            "@type": "Place",
-            "name": "花蓮縣",
-            "address": {
-                "@type": "PostalAddress",
-                "addressLocality": "花蓮市",
-                "addressRegion": "花蓮縣",
-                "addressCountry": "TW"
-            }
-        }
-    }
-    </script>
+    <link rel="stylesheet" href="/styles.css">
 </head>
 
 <body
@@ -226,7 +133,7 @@
                 d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
                 clip-rule="evenodd" />
         </svg>
-        <span class="text-[10px] sm:text-xs font-bold tracking-wide" data-i18n="githubStars">Give stars!!</span>
+        <span class="text-[10px] sm:text-xs font-bold tracking-wide" data-i18n="githubStars">給個星星!!</span>
     </a>
 
     <!-- Interactive Background Canvas -->
@@ -262,13 +169,10 @@
                                 </svg>
                             </div>
                             <div class="flex flex-col items-start justify-center">
-                                <h1 class="text-xl sm:text-3xl font-bold tracking-tight" data-i18n="title">AC Status Portal
-                                </h1>
+                                <h1 class="text-xl sm:text-3xl font-bold tracking-tight" data-i18n="title">冷氣餘額查詢</h1>
                                 <span
                                     class="inline-block mt-0.5 sm:mt-1 px-2 py-0.5 sm:px-3 sm:py-1 rounded-full text-[10px] sm:text-xs font-bold tracking-wide bg-indigo-100/90 text-indigo-800 dark:bg-indigo-900/50 dark:text-indigo-300 border border-indigo-200 dark:border-indigo-800/50 backdrop-blur-sm"
-                                    data-i18n="campusBadge">
-                                    Jieren Campus Only
-                                </span>
+                                    data-i18n="campusBadge">限介仁校區</span>
                             </div>
                         </div>
                         <!-- Language Toggle (prominent, easy to find) -->
@@ -294,7 +198,7 @@
                                     <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
                                     <polyline points="22,6 12,13 2,6" />
                                 </svg>
-                                <span id="contactText" data-i18n="contactMe">Contact Me</span>
+                                <span id="contactText" data-i18n="contactMe">聯絡我</span>
                             </button>
                             <button id="btn-lang"
                                 class="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-blue-50 dark:bg-blue-900/40 text-blue-600 dark:text-blue-400 hover:bg-blue-100 dark:hover:bg-blue-900/60 transition-all border-2 border-blue-200 dark:border-blue-800 font-bold text-sm shadow-sm focus:outline-none focus:ring-2 focus:ring-blue-500">
@@ -305,13 +209,11 @@
                                     <line x1="2" x2="22" y1="12" y2="12" />
                                     <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
                                 </svg>
-                                <span id="langText" class="text-sm font-bold tracking-wide">EN</span>
+                                <span id="langText" class="text-sm font-bold tracking-wide">中</span>
                             </button>
                         </div>
                     </div>
-                    <p class="text-gray-500 dark:text-gray-400 text-sm sm:text-base mt-1" data-i18n="subtitle">
-                        Monitor dormitory air conditioning credits instantly.
-                    </p>
+                    <p class="text-gray-500 dark:text-gray-400 text-sm sm:text-base mt-1" data-i18n="subtitle">即時監控宿舍冷氣電費餘額。</p>
                 </div>
 
                 <!-- Form Card -->
@@ -351,7 +253,7 @@
                                 <polyline points="15 3 21 3 21 9" />
                                 <line x1="10" x2="21" y1="14" y2="3" />
                             </svg>
-                            <span data-i18n="tcuSystem">TCU System</span>
+                            <span data-i18n="tcuSystem">TCU 校務系統</span>
                         </a>
                         <a href="https://moodle.tcu.edu.tw/" target="_blank"
                             class="flex items-center gap-1 px-2 py-1.5 sm:px-3 sm:py-2 rounded-lg sm:rounded-xl bg-orange-50/90 dark:bg-orange-900/30 text-orange-600 dark:text-orange-400 hover:bg-orange-100 dark:hover:bg-orange-900/50 transition-all border border-orange-200/80 dark:border-orange-800/50 text-xs sm:text-sm font-semibold">
@@ -360,7 +262,7 @@
                                 stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20" />
                             </svg>
-                            <span data-i18n="moodleSystem">Moodle</span>
+                            <span data-i18n="moodleSystem">Moodle 學習系統</span>
                         </a>
                         <a href="https://docs.google.com/forms/d/e/1FAIpQLScpNFWH5ujRJ2EnpDQ8fE3fGerV-WDwul4ZOe2Z5Dg2AeSehw/viewform?usp=dialog"
                             target="_blank"
@@ -374,7 +276,18 @@
                                 <line x1="16" x2="8" y1="17" y2="17" />
                                 <polyline points="10 9 9 9 8 9" />
                             </svg>
-                            <span data-i18n="lateForm">Late Arrive Form</span>
+                            <span data-i18n="lateForm">晚歸請假表單</span>
+                        </a>
+                        <a href="#menu"
+                            class="flex items-center gap-1 px-2 py-1.5 sm:px-3 sm:py-2 rounded-lg sm:rounded-xl bg-emerald-50/90 dark:bg-emerald-900/30 text-emerald-700 dark:text-emerald-400 hover:bg-emerald-100 dark:hover:bg-emerald-900/50 transition-all border border-emerald-200/80 dark:border-emerald-800/50 text-xs sm:text-sm font-semibold">
+                            <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" />
+                                <path d="M7 2v20" />
+                                <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7" />
+                            </svg>
+                            <span data-i18n="menuShortcut">今日菜單</span>
                         </a>
                     </div>
 
@@ -399,7 +312,7 @@
                                     <path d="M8 10h.01" />
                                     <path d="M8 14h.01" />
                                 </svg>
-                                <span data-i18n="dormTypeLabel">Dormitory Type</span>
+                                <span data-i18n="dormTypeLabel">宿舍類型</span>
                             </label>
                             <div
                                 class="relative flex bg-gray-100 dark:bg-gray-900/60 p-1 sm:p-1.5 rounded-lg sm:rounded-xl border border-gray-200 dark:border-gray-700/50 overflow-hidden">
@@ -410,11 +323,11 @@
 
                                 <button type="button" id="btn-male"
                                     class="relative flex-1 flex justify-center items-center py-1.5 sm:py-2.5 text-xs sm:text-sm font-medium z-10 rounded-md sm:rounded-lg transition-colors duration-300 text-blue-600 dark:text-blue-400">
-                                    <span data-i18n="maleDorm">Male Dorm</span>
+                                    <span data-i18n="maleDorm">男生宿舍</span>
                                 </button>
                                 <button type="button" id="btn-female"
                                     class="relative flex-1 flex justify-center items-center py-1.5 sm:py-2.5 text-xs sm:text-sm font-medium z-10 rounded-md sm:rounded-lg transition-colors duration-300 text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200">
-                                    <span data-i18n="femaleDorm">Female Dorm</span>
+                                    <span data-i18n="femaleDorm">女生宿舍</span>
                                 </button>
                             </div>
                         </div>
@@ -432,19 +345,19 @@
                                     <line x1="10" x2="8" y1="3" y2="21" />
                                     <line x1="16" x2="14" y1="3" y2="21" />
                                 </svg>
-                                <span data-i18n="roomNumLabel">Room Number</span>
+                                <span data-i18n="roomNumLabel">房間號碼</span>
                             </label>
                             <div class="relative">
-                                <input id="roomID" type="text" placeholder="e.g. A201" maxlength="4"
+                                <input id="roomID" type="text" placeholder="例如: A201" maxlength="4"
                                     class="w-full bg-gray-50/80 dark:bg-gray-900/60 border border-gray-300 dark:border-gray-700/50 text-gray-900 dark:text-white rounded-lg sm:rounded-xl px-3 py-2 sm:px-4 sm:py-3 outline-none focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition-all font-mono uppercase text-base sm:text-lg tracking-wider placeholder:text-gray-400 dark:placeholder:text-gray-600 backdrop-blur-sm" />
                                 <div id="validationBadge"
                                     class="absolute right-2 sm:right-3 top-1/2 -translate-y-1/2 flex items-center hidden">
                                     <span id="badgeValid"
                                         class="hidden text-[10px] sm:text-xs font-semibold bg-green-100/90 text-green-700 dark:bg-green-900/40 dark:text-green-400 px-1.5 py-0.5 sm:px-2 sm:py-1 rounded-md"
-                                        data-i18n="valid">Valid</span>
+                                        data-i18n="valid">格式正確</span>
                                     <span id="badgeInvalid"
                                         class="hidden text-[10px] sm:text-xs font-semibold bg-red-100/90 text-red-700 dark:bg-red-900/40 dark:text-red-400 px-1.5 py-0.5 sm:px-2 sm:py-1 rounded-md"
-                                        data-i18n="invalid">Invalid</span>
+                                        data-i18n="invalid">格式錯誤</span>
                                 </div>
                             </div>
                         </div>
@@ -457,7 +370,7 @@
                                 stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <path d="M21 12a9 9 0 1 1-6.219-8.56" />
                             </svg>
-                            <span id="btnText" data-i18n="btnCheck">Check AC Credits</span>
+                            <span id="btnText" data-i18n="btnCheck">查詢冷氣餘額</span>
                         </button>
 
                         <!-- Error Message -->
@@ -489,9 +402,7 @@
                             </svg>
                         </div>
                         <p class="text-xs sm:text-sm font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-widest"
-                            data-i18n="creditsLeft">
-                            AC Credits Left
-                        </p>
+                            data-i18n="creditsLeft">冷氣剩餘金額</p>
                         <div class="flex items-baseline justify-center gap-1.5 sm:gap-2 mb-1 sm:mb-2">
                             <div id="resultCredits"
                                 class="text-4xl sm:text-6xl font-black text-gray-900 dark:text-white tracking-tight">
@@ -521,35 +432,35 @@
                             <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
                         </svg>
                         <h3 class="text-[10px] sm:text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider"
-                            data-i18n="statsTitle">Live Usage Stats</h3>
+                            data-i18n="statsTitle">即時查詢統計</h3>
                     </div>
 
                     <div class="flex justify-between items-center divide-x divide-gray-200 dark:divide-gray-700/50">
                         <div class="flex flex-col items-center flex-1 px-1">
                             <span
                                 class="text-[9px] sm:text-[10px] lg:text-xs font-medium text-gray-500 dark:text-gray-400 mb-0.5"
-                                data-i18n="statsToday">Today</span>
+                                data-i18n="statsToday">今日</span>
                             <span id="statToday"
                                 class="text-sm sm:text-base lg:text-lg font-bold text-gray-900 dark:text-white">-</span>
                         </div>
                         <div class="flex flex-col items-center flex-1 px-1">
                             <span
                                 class="text-[9px] sm:text-[10px] lg:text-xs font-medium text-gray-500 dark:text-gray-400 mb-0.5"
-                                data-i18n="statsThisWeek">This Week</span>
+                                data-i18n="statsThisWeek">本週</span>
                             <span id="statThisWeek"
                                 class="text-sm sm:text-base lg:text-lg font-bold text-gray-900 dark:text-white">-</span>
                         </div>
                         <div class="flex flex-col items-center flex-1 px-1">
                             <span
                                 class="text-[9px] sm:text-[10px] lg:text-xs font-medium text-gray-500 dark:text-gray-400 mb-0.5"
-                                data-i18n="statsMonthly">This Month</span>
+                                data-i18n="statsMonthly">本月</span>
                             <span id="statMonthly"
                                 class="text-sm sm:text-base lg:text-lg font-bold text-gray-900 dark:text-white">-</span>
                         </div>
                         <div class="flex flex-col items-center flex-1 px-1">
                             <span
                                 class="text-[9px] sm:text-[10px] lg:text-xs font-medium text-gray-500 dark:text-gray-400 mb-0.5"
-                                data-i18n="statsTotal">Total</span>
+                                data-i18n="statsTotal">總計</span>
                             <span id="statTotal"
                                 class="text-sm sm:text-base lg:text-lg font-bold text-blue-600 dark:text-blue-400">-</span>
                         </div>
@@ -576,7 +487,7 @@
                             </div>
                             <div>
                                 <h3 class="text-sm sm:text-base font-bold text-gray-900 dark:text-white"
-                                    data-i18n="busSchedule">Bus Schedule</h3>
+                                    data-i18n="busSchedule">校車時刻表</h3>
                                 <p id="busNextSummary" class="text-[10px] sm:text-xs text-emerald-600 dark:text-emerald-400 font-medium">
                                     --
                                 </p>
@@ -609,27 +520,27 @@
                         <div class="flex flex-wrap gap-1.5 sm:gap-2" id="busTabs" role="tablist">
                             <button data-route="main-jieren" role="tab" aria-selected="true"
                                 class="bus-tab flex-1 min-w-[80px] px-1.5 py-1.5 sm:px-3 sm:py-2 rounded-lg text-[10px] sm:text-xs font-semibold transition-all bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800/50 focus:outline-none focus:ring-2 focus:ring-emerald-500">
-                                <span data-i18n="routeMainToJieren">Main → Jieren</span>
+                                <span data-i18n="routeMainToJieren">中央 → 介仁</span>
                             </button>
                             <button data-route="jieren-main" role="tab" aria-selected="false"
                                 class="bus-tab flex-1 min-w-[80px] px-1.5 py-1.5 sm:px-3 sm:py-2 rounded-lg text-[10px] sm:text-xs font-semibold transition-all bg-gray-100 text-gray-600 dark:bg-gray-800/60 dark:text-gray-400 border border-gray-200 dark:border-gray-700/50 hover:bg-gray-200 dark:hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-emerald-500">
-                                <span data-i18n="routeJierenToMain">Jieren → Main</span>
+                                <span data-i18n="routeJierenToMain">介仁 → 中央</span>
                             </button>
                             <button data-route="main-jianguo" role="tab" aria-selected="false"
                                 class="bus-tab flex-1 min-w-[80px] px-1.5 py-1.5 sm:px-3 sm:py-2 rounded-lg text-[10px] sm:text-xs font-semibold transition-all bg-gray-100 text-gray-600 dark:bg-gray-800/60 dark:text-gray-400 border border-gray-200 dark:border-gray-700/50 hover:bg-gray-200 dark:hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-emerald-500">
-                                <span data-i18n="routeMainToJianguo">Main → Jianguo</span>
+                                <span data-i18n="routeMainToJianguo">中央 → 建國</span>
                             </button>
                             <button data-route="jianguo-main" role="tab" aria-selected="false"
                                 class="bus-tab flex-1 min-w-[80px] px-1.5 py-1.5 sm:px-3 sm:py-2 rounded-lg text-[10px] sm:text-xs font-semibold transition-all bg-gray-100 text-gray-600 dark:bg-gray-800/60 dark:text-gray-400 border border-gray-200 dark:border-gray-700/50 hover:bg-gray-200 dark:hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-emerald-500">
-                                <span data-i18n="routeJianguoToMain">Jianguo → Main</span>
+                                <span data-i18n="routeJianguoToMain">建國 → 中央</span>
                             </button>
                             <button data-route="jieren-jianguo" role="tab" aria-selected="false"
                                 class="bus-tab flex-1 min-w-[80px] px-1.5 py-1.5 sm:px-3 sm:py-2 rounded-lg text-[10px] sm:text-xs font-semibold transition-all bg-gray-100 text-gray-600 dark:bg-gray-800/60 dark:text-gray-400 border border-gray-200 dark:border-gray-700/50 hover:bg-gray-200 dark:hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-emerald-500">
-                                <span data-i18n="routeJierenToJianguo">Jieren → Jianguo</span>
+                                <span data-i18n="routeJierenToJianguo">介仁 → 建國</span>
                             </button>
                             <button data-route="jianguo-jieren" role="tab" aria-selected="false"
                                 class="bus-tab flex-1 min-w-[80px] px-1.5 py-1.5 sm:px-3 sm:py-2 rounded-lg text-[10px] sm:text-xs font-semibold transition-all bg-gray-100 text-gray-600 dark:bg-gray-800/60 dark:text-gray-400 border border-gray-200 dark:border-gray-700/50 hover:bg-gray-200 dark:hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-emerald-500">
-                                <span data-i18n="routeJianguoToJieren">Jianguo → Jieren</span>
+                                <span data-i18n="routeJianguoToJieren">建國 → 介仁</span>
                             </button>
                         </div>
 
@@ -637,7 +548,7 @@
                         <div id="busCountdownBox"
                             class="bg-emerald-50/80 dark:bg-emerald-900/20 border border-emerald-200 dark:border-emerald-800/50 rounded-xl sm:rounded-2xl p-3 sm:p-5 text-center transition-colors duration-300">
                             <p id="busNextLabel" class="text-[10px] sm:text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-1"
-                                data-i18n="nextBus">Next Bus</p>
+                                data-i18n="nextBus">下一班車</p>
                             <div id="busCountdown" class="text-2xl sm:text-4xl font-black text-emerald-700 dark:text-emerald-300 tracking-tight transition-colors duration-300">
                                 --
                             </div>
@@ -650,7 +561,7 @@
                         <div>
                             <div class="flex items-center justify-between mb-2">
                                 <p class="text-[10px] sm:text-xs font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wider"
-                                    data-i18n="allDepartures">All Departures</p>
+                                    data-i18n="allDepartures">全部班次</p>
                                 <span id="busDayTypeBadge"
                                     class="text-[9px] sm:text-[10px] font-bold px-2 py-0.5 rounded-full bg-gray-100 dark:bg-gray-800 text-gray-500 dark:text-gray-400 border border-gray-200 dark:border-gray-700">
                                     Weekdays
@@ -663,14 +574,78 @@
                         </div>
 
                         <p class="text-[9px] sm:text-[10px] text-gray-400 dark:text-gray-500 text-center pt-1 border-t border-gray-100 dark:border-gray-700/50"
-                            data-i18n="busNote">
-                            Schedules subject to change. Check official TCU notices.
-                        </p>
+                            data-i18n="busNote">時刻表僅供參考，請以慈濟大學官方公告為準。</p>
                     </div>
                 </div>
 
             </div>
         </div>
+
+        <!-- Cafeteria Menu: one column on mobile, lunch + dinner side by side on desktop. Filled by menu.js -->
+        <section id="menu" aria-labelledby="menuTitle"
+            class="w-full max-w-[360px] sm:max-w-[400px] lg:max-w-[992px] mt-3 sm:mt-6 relative z-20 scroll-mt-4">
+            <div
+                class="bg-white/95 dark:bg-[#1e293b]/95 backdrop-blur-xl border border-gray-200/80 dark:border-gray-700/50 rounded-2xl sm:rounded-3xl shadow-2xl transition-colors overflow-hidden">
+                <div class="relative flex items-center justify-between gap-3 px-4 sm:px-6 py-3 sm:py-4">
+                    <div class="flex items-center gap-2 sm:gap-3 min-w-0">
+                        <div class="p-1.5 sm:p-2 bg-emerald-100/90 dark:bg-emerald-900/40 rounded-lg sm:rounded-xl shrink-0">
+                            <svg class="w-4 h-4 sm:w-5 sm:h-5 text-emerald-600 dark:text-emerald-400"
+                                xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" />
+                                <path d="M7 2v20" />
+                                <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7" />
+                            </svg>
+                        </div>
+                        <div class="min-w-0">
+                            <h2 id="menuTitle" class="text-sm sm:text-base font-bold text-gray-900 dark:text-white"
+                                data-i18n="menuTitle">妙膳廳菜單</h2>
+                            <p class="text-[10px] sm:text-xs text-gray-500 dark:text-gray-400" data-i18n="menuSubtitle">建國、介仁校區・健康蔬食</p>
+                            <p id="menuSummary"
+                                class="text-[10px] sm:text-xs text-emerald-600 dark:text-emerald-400 font-medium truncate">--</p>
+                        </div>
+                    </div>
+                    <svg id="menuExpandIcon" class="w-4 h-4 sm:w-5 sm:h-5 text-gray-400 shrink-0 transition-transform duration-300"
+                        xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="6 9 12 15 18 9" />
+                    </svg>
+                    <!-- Covers the whole header so the heading stays outside the button -->
+                    <button id="menuToggleBtn" type="button" aria-expanded="false" aria-controls="menuContent"
+                        aria-labelledby="menuTitle"
+                        class="absolute inset-0 w-full h-full rounded-2xl sm:rounded-3xl focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:ring-inset"></button>
+                </div>
+
+                <div id="menuContent"
+                    class="hidden border-t border-gray-200 dark:border-gray-700/50 px-4 sm:px-6 py-3 sm:py-4 space-y-3 sm:space-y-4">
+                    <div id="menuDateStrip" role="group"
+                        class="no-scrollbar relative flex gap-1.5 sm:gap-2 overflow-x-auto snap-x lg:flex-wrap lg:overflow-visible py-0.5 -mx-1 px-1"></div>
+
+                    <div id="menuMealTabs" role="group"
+                        class="lg:hidden grid grid-cols-2 gap-1 p-1 rounded-xl bg-gray-100 dark:bg-gray-900/60 border border-gray-200 dark:border-gray-700/50">
+                        <button type="button" data-meal="lunch" aria-pressed="false">
+                            <span class="menu-meal-name" data-i18n="menuLunch">午餐</span>
+                            <span class="menu-meal-time text-[10px] font-medium opacity-75"></span>
+                        </button>
+                        <button type="button" data-meal="dinner" aria-pressed="false">
+                            <span class="menu-meal-name" data-i18n="menuDinner">晚餐</span>
+                            <span class="menu-meal-time text-[10px] font-medium opacity-75"></span>
+                        </button>
+                    </div>
+
+                    <div id="menuPanels" class="grid gap-3 lg:grid-cols-2 lg:gap-4"></div>
+
+                    <p class="text-[9px] sm:text-[10px] text-gray-400 dark:text-gray-500 text-center pt-2 border-t border-gray-100 dark:border-gray-700/50">
+                        <span id="menuUpdated"></span>
+                        · <a id="menuSourceLink" target="_blank" rel="noopener noreferrer"
+                            href="https://script.google.com/a/macros/gms.tcu.edu.tw/s/AKfycbwvsUUhKzYat6d7L7g3g3KLmVs6UB5eAqoWxkvzguy4vyI8P84SfUD85KJcyTQjfocwzg/exec"
+                            class="underline underline-offset-2 hover:text-emerald-600 dark:hover:text-emerald-400"
+                            data-i18n="menuSource">官方菜單</a>
+                        · <span data-i18n="menuTranslationNote">英文菜名為翻譯，僅供參考</span>
+                    </p>
+                </div>
+            </div>
+        </section>
     </main>
 
     <!-- SEO Footer -->
@@ -680,14 +655,14 @@
         <div id="footerContent"
             class="max-w-3xl mx-auto overflow-hidden transition-all duration-300 ease-in-out opacity-40 hover:opacity-100 max-h-[20px] md:max-h-[100px] cursor-pointer md:cursor-auto">
             <p class="text-[10px] md:text-sm text-gray-500 dark:text-gray-400 leading-tight mb-1">
-                <strong data-i18n="aboutTitle">About Jieren Campus AC Monitor:</strong> <span data-i18n="aboutText">This is an independent utility tool designed specifically for students living in the Tzu Chi University (TCU) Jieren Campus dormitories. Easily track your room air conditioning balances, check valid room credits, and stay updated on daily campus AC usage.</span>
+                <strong data-i18n="aboutTitle">關於慈大介仁校區冷氣查詢</strong> <span data-i18n="aboutText">本系統專為慈濟大學介仁校區住宿生設計，提供即時的介仁宿舍冷氣電費餘額查詢、慈濟校車時刻表，以及妙膳廳每日午餐與晚餐菜單（中英雙語），幫助您輕鬆安排校園生活。</span>
             </p>
         </div>
 
         <!-- Mobile Expand Indicator -->
         <div id="footerExpandBtn"
             class="md:hidden text-[9px] text-blue-500 font-semibold cursor-pointer mt-0.5 opacity-60 hover:opacity-100 flex items-center gap-1">
-            <span data-i18n="readMore">Read more...</span>
+            <span data-i18n="readMore">顯示更多...</span>
             <svg id="expandIcon" class="w-3 h-3 transition-transform duration-300" xmlns="http://www.w3.org/2000/svg"
                 viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
                 stroke-linejoin="round">
@@ -696,930 +671,16 @@
         </div>
 
         <p class="text-[8px] sm:text-[9px] text-gray-400 dark:text-gray-500 tracking-widest uppercase font-semibold mt-1 opacity-50"
-            data-i18n="releaseDate">
-            Released since 2026/03/09
-        </p>
+            data-i18n="releaseDate">自 2026/03/09 上線</p>
     </div>
 
     <!-- Locale Files -->
-    <script src="locales/en.js"></script>
-    <script src="locales/zh.js"></script>
+    <script src="/locales/en.js"></script>
+    <script src="/locales/zh.js"></script>
 
     <!-- Application Script -->
-    <script>
-        // --- Translations ---
-        const translations = {
-            en: TRANSLATIONS_EN,
-            zh: TRANSLATIONS_ZH
-        };
-
-        // --- State Variables ---
-        const urlParams = new URLSearchParams(window.location.search);
-        let currentLang = urlParams.get('lang') === 'en' ? 'en' : 'zh';
-        let isDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-        let dormType = '1'; // '1' = Male, '0' = Female
-        let roomID = '';
-        let isValid = false;
-        let isLoading = false;
-        let stats = null;
-        let hasSearchedFemale = false;
-        let lastResultDormType = null;
-        let lastResultRoomID = null;
-
-        // --- Update Result Visibility ---
-        function updateResultVisibility() {
-            // Hide result if on female dorm and hasn't searched female yet, unless we have a cached result for current inputs
-            if (dormType === '0' && !hasSearchedFemale && !(lastResultDormType === dormType && lastResultRoomID === roomID)) {
-                resultCard.classList.add('hidden');
-            } else if (lastResultDormType === dormType && lastResultRoomID === roomID) {
-                resultCard.classList.remove('hidden');
-            }
-        }
-        const htmlRoot = document.documentElement;
-        const btnLang = document.getElementById('btn-lang');
-        const langText = document.getElementById('langText');
-        const btnContact = document.getElementById('btn-contact');
-        const contactText = document.getElementById('contactText');
-        const btnTheme = document.getElementById('btn-theme');
-        const iconSun = document.getElementById('icon-sun');
-        const iconMoon = document.getElementById('icon-moon');
-
-        // Form & Sliding elements
-        const form = document.getElementById('checkForm');
-        const inputRoom = document.getElementById('roomID');
-        const btnMale = document.getElementById('btn-male');
-        const btnFemale = document.getElementById('btn-female');
-        const sliderBg = document.getElementById('slider-bg');
-        const validationBadge = document.getElementById('validationBadge');
-        const badgeValid = document.getElementById('badgeValid');
-        const badgeInvalid = document.getElementById('badgeInvalid');
-        const btnSubmit = document.getElementById('btnSubmit');
-        const btnText = document.getElementById('btnText');
-        const loadingIcon = document.getElementById('loadingIcon');
-
-        // Feedback elements
-        const errorContainer = document.getElementById('errorContainer');
-        const errorMessage = document.getElementById('errorMessage');
-        const resultCard = document.getElementById('resultCard');
-        const resultCredits = document.getElementById('resultCredits');
-        const resultRoomInfo = document.getElementById('resultRoomInfo');
-
-        // Stats elements
-        const statToday = document.getElementById('statToday');
-        const statThisWeek = document.getElementById('statThisWeek');
-        const statMonthly = document.getElementById('statMonthly');
-        const statTotal = document.getElementById('statTotal');
-
-        // --- Language Switcher ---
-        function updateLanguage() {
-            const t = translations[currentLang];
-            document.querySelectorAll('[data-i18n]').forEach(el => {
-                const key = el.getAttribute('data-i18n');
-                if (t[key]) {
-                    if (el.tagName === 'INPUT') el.placeholder = t[key];
-                    else el.textContent = t[key];
-                }
-            });
-            inputRoom.placeholder = t.placeholder;
-            langText.textContent = currentLang === 'en' ? 'EN' : '中';
-
-            // Update bus summary if bus elements exist
-            if (busCountdown) renderBusSchedule();
-
-            // Update button text contextually if loading
-            if (isLoading) {
-                btnText.textContent = t.btnConnecting;
-            }
-        }
-
-        btnLang.addEventListener('click', () => {
-            currentLang = currentLang === 'en' ? 'zh' : 'en';
-            
-            // Update URL so shareable links retain the language
-            const newUrl = new URL(window.location);
-            newUrl.searchParams.set('lang', currentLang);
-            window.history.pushState({}, '', newUrl);
-            
-            updateLanguage();
-        });
-
-        // --- Contact Me: Copy Email ---
-        const EMAIL = 'aaron@jieren.my.id';
-        btnContact.addEventListener('click', async () => {
-            try {
-                await navigator.clipboard.writeText(EMAIL);
-            } catch {
-                // Fallback for browsers without clipboard API
-                const ta = document.createElement('textarea');
-                ta.value = EMAIL;
-                ta.style.position = 'fixed';
-                ta.style.opacity = '0';
-                document.body.appendChild(ta);
-                ta.select();
-                document.execCommand('copy');
-                document.body.removeChild(ta);
-            }
-            // Show the email on the button so user knows what was copied
-            const originalText = contactText.textContent;
-            contactText.textContent = EMAIL;
-            btnContact.classList.add('!bg-green-50', '!dark:bg-green-900/40', '!text-green-600', '!dark:!text-green-400', '!border-green-200', '!dark:!border-green-800');
-            setTimeout(() => {
-                contactText.textContent = originalText;
-                btnContact.classList.remove('!bg-green-50', '!dark:bg-green-900/40', '!text-green-600', '!dark:!text-green-400', '!border-green-200', '!dark:!border-green-800');
-            }, 2000);
-        });
-
-        // --- Theme Switcher ---
-        btnTheme.addEventListener('click', () => {
-            isDark = !isDark;
-            if (isDark) {
-                htmlRoot.classList.add('dark');
-                iconSun.classList.add('hidden');
-                iconMoon.classList.remove('hidden');
-            } else {
-                htmlRoot.classList.remove('dark');
-                iconSun.classList.remove('hidden');
-                iconMoon.classList.add('hidden');
-            }
-        });
-
-        // --- Sliding Dorm Type Selector ---
-        function setDormType(type) {
-            dormType = type;
-            if (dormType === '1') {
-                sliderBg.classList.replace('translate-x-full', 'translate-x-0');
-                btnMale.className = "relative flex-1 flex justify-center items-center py-1.5 sm:py-2.5 text-xs sm:text-sm font-medium z-10 rounded-md sm:rounded-lg transition-colors duration-300 text-blue-600 dark:text-blue-400";
-                btnFemale.className = "relative flex-1 flex justify-center items-center py-1.5 sm:py-2.5 text-xs sm:text-sm font-medium z-10 rounded-md sm:rounded-lg transition-colors duration-300 text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200";
-            } else {
-                sliderBg.classList.replace('translate-x-0', 'translate-x-full');
-                btnMale.className = "relative flex-1 flex justify-center items-center py-1.5 sm:py-2.5 text-xs sm:text-sm font-medium z-10 rounded-md sm:rounded-lg transition-colors duration-300 text-gray-500 dark:text-gray-400 hover:text-gray-700 dark:hover:text-gray-200";
-                btnFemale.className = "relative flex-1 flex justify-center items-center py-1.5 sm:py-2.5 text-xs sm:text-sm font-medium z-10 rounded-md sm:rounded-lg transition-colors duration-300 text-pink-600 dark:text-pink-400";
-            }
-            updateResultVisibility();
-        }
-        btnMale.addEventListener('click', () => setDormType('1'));
-        btnFemale.addEventListener('click', () => setDormType('0'));
-
-        // --- Input Validation ---
-        inputRoom.addEventListener('input', (e) => {
-            roomID = e.target.value.toUpperCase();
-            e.target.value = roomID; // enforce uppercase visually
-
-            const regex = /^[a-zA-Z]\d{3}$/;
-            isValid = regex.test(roomID);
-
-            // Update result visibility
-            updateResultVisibility();
-
-            if (roomID.length > 0) {
-                validationBadge.classList.remove('hidden');
-                if (isValid) {
-                    badgeValid.classList.remove('hidden');
-                    badgeInvalid.classList.add('hidden');
-                } else {
-                    badgeValid.classList.add('hidden');
-                    badgeInvalid.classList.remove('hidden');
-                }
-            } else {
-                validationBadge.classList.add('hidden');
-            }
-            btnSubmit.disabled = !isValid || isLoading;
-        });
-
-        // --- Form Submission & API Call ---
-        form.addEventListener('submit', async (e) => {
-            e.preventDefault();
-            if (!isValid) return;
-
-            // Skip if already showing the same result
-            if (lastResultDormType === dormType && lastResultRoomID === roomID) {
-                return;
-            }
-
-            // Set Loading state
-            isLoading = true;
-            btnSubmit.disabled = true;
-            btnText.textContent = translations[currentLang].btnConnecting;
-            loadingIcon.classList.remove('hidden');
-            errorContainer.classList.add('hidden');
-            resultCard.classList.add('hidden');
-
-            const formattedRoomID = roomID;
-            const targetUrl = `http://203.72.75.10:808/Dormitory/GetRoomInfoByID?ID=${formattedRoomID}&SEX=${dormType}`;
-
-            const proxyUrl = `https://ac-proxy.pres26aaron.workers.dev/?url=${encodeURIComponent(targetUrl)}`;
-
-            let success = false;
-            let textData = "";
-
-            try {
-                const response = await fetch(proxyUrl);
-                if (response.ok) {
-                    textData = await response.text();
-                    if (textData && textData.includes('剩餘金額')) {
-                        success = true;
-                    } else if (textData && textData.includes('查無此房號')) {
-                        throw new Error(translations[currentLang].errNotFound);
-                    }
-                }
-
-                if (!success) throw new Error(translations[currentLang].errProxy);
-
-                // Parse Result
-                const match = textData.match(/[\d.]+/);
-                const credits = match ? match[0] : '0.00';
-
-                // Show Result
-                resultCredits.textContent = credits;
-                const dormName = dormType === '1' ? translations[currentLang].maleDorm : translations[currentLang].femaleDorm;
-                resultRoomInfo.textContent = `${dormName} ${translations[currentLang].room} ${formattedRoomID}`;
-                resultCard.classList.remove('hidden');
-
-                // Update last result tracking
-                lastResultDormType = dormType;
-                lastResultRoomID = roomID;
-
-                // Mark as searched for female if applicable
-                if (dormType === '0') hasSearchedFemale = true;
-
-            } catch (err) {
-                // Promise.any() throws AggregateError when all proxies fail
-                const msg = (err instanceof AggregateError || err.message === 'All promises were rejected')
-                    ? translations[currentLang].errProxy
-                    : (err.message || translations[currentLang].errFetch);
-                errorMessage.textContent = msg;
-                errorContainer.classList.remove('hidden');
-            } finally {
-                // Reset Loading state
-                isLoading = false;
-                btnSubmit.disabled = !isValid;
-                btnText.textContent = translations[currentLang].btnCheck;
-                loadingIcon.classList.add('hidden');
-            }
-        });
-
-        // --- Fetch Stats ---
-        function getStatValue(keyLower, keyUpper, keySpaced) {
-            if (!stats) return '-';
-            if (stats[keyLower] !== undefined && stats[keyLower] !== null) return stats[keyLower];
-            if (stats[keyUpper] !== undefined && stats[keyUpper] !== null) return stats[keyUpper];
-            if (keySpaced && stats[keySpaced] !== undefined && stats[keySpaced] !== null) return stats[keySpaced];
-            return '-';
-        }
-
-        async function fetchStats() {
-            const targetUrl = 'https://acdorm.pres26aaron.workers.dev/';
-            const proxyUrl = `https://corsproxy.io/?${encodeURIComponent(targetUrl)}`;
-
-            // Get Stats (with credentials to avoid counting refresh as view)
-            try {
-                let res = await fetch(targetUrl, { method: 'GET', credentials: 'include' });
-                if (!res.ok) throw new Error("Direct fetch blocked");
-                stats = await res.json();
-            } catch (err) {
-                try {
-                    let proxyRes = await fetch(proxyUrl, { method: 'GET' });
-                    if (proxyRes.ok) stats = await proxyRes.json();
-                } catch (proxyErr) {
-                    console.warn("Stats fetch skipped.");
-                }
-            }
-
-            // Update UI Stats
-            if (stats) {
-                statToday.textContent = getStatValue('today', 'Today');
-                statThisWeek.textContent = getStatValue('this_week', 'This Week');
-                statMonthly.textContent = getStatValue('monthly', 'Monthly', 'This Month');
-                statTotal.textContent = getStatValue('total', 'Total');
-            }
-        }
-
-        // --- Background Canvas Animation ---
-        function initCanvas() {
-            const canvas = document.getElementById('bg-canvas');
-            const ctx = canvas.getContext('2d');
-            let particlesArray = [];
-            let explosionsArray = [];
-            let mouse = { x: null, y: null, radius: 150 };
-
-            canvas.width = window.innerWidth;
-            canvas.height = window.innerHeight;
-
-            window.addEventListener('mousemove', (e) => { mouse.x = e.x; mouse.y = e.y; });
-            window.addEventListener('click', (e) => {
-                for (let i = 0; i < 20; i++) explosionsArray.push(new Explosion(e.x, e.y));
-            });
-
-            window.addEventListener('resize', () => {
-                canvas.width = window.innerWidth;
-                canvas.height = window.innerHeight;
-                particlesArray = [];
-                createParticles();
-            });
-
-            class Particle {
-                constructor() {
-                    this.x = Math.random() * canvas.width;
-                    this.y = Math.random() * canvas.height;
-                    this.size = Math.random() * 2 + 1;
-                    this.speedX = Math.random() * 1 - 0.5;
-                    this.speedY = Math.random() * 1 - 0.5;
-                }
-                update() {
-                    this.x += this.speedX;
-                    this.y += this.speedY;
-                    if (this.x > canvas.width || this.x < 0) this.speedX = -this.speedX;
-                    if (this.y > canvas.height || this.y < 0) this.speedY = -this.speedY;
-
-                    let dx = mouse.x - this.x;
-                    let dy = mouse.y - this.y;
-                    let distance = Math.sqrt(dx * dx + dy * dy);
-
-                    if (distance < mouse.radius) {
-                        ctx.beginPath();
-                        ctx.strokeStyle = isDark
-                            ? `rgba(147, 197, 253, ${(1 - distance / mouse.radius) * 0.5})`
-                            : `rgba(15, 23, 42, ${(1 - distance / mouse.radius) * 0.4})`;
-                        ctx.lineWidth = 1;
-                        ctx.moveTo(this.x, this.y);
-                        ctx.lineTo(mouse.x, mouse.y);
-                        ctx.stroke();
-                    }
-                }
-                draw() {
-                    ctx.fillStyle = isDark ? 'rgba(147, 197, 253, 0.4)' : 'rgba(15, 23, 42, 0.3)';
-                    ctx.beginPath();
-                    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-                    ctx.fill();
-                }
-            }
-
-            class Explosion {
-                constructor(x, y) {
-                    this.x = x;
-                    this.y = y;
-                    this.speedX = Math.random() * 6 - 3;
-                    this.speedY = Math.random() * 6 - 3;
-                    this.size = Math.random() * 5 + 2;
-                    const darkColors = ['#00f7ff', '#3b82f6', '#ffffff'];
-                    const lightColors = ['#0f172a', '#1e293b', '#334155'];
-                    const colors = isDark ? darkColors : lightColors;
-                    this.color = colors[Math.floor(Math.random() * colors.length)];
-                }
-                update() {
-                    this.x += this.speedX;
-                    this.y += this.speedY;
-                    if (this.size > 0.1) this.size -= 0.1;
-                }
-                draw() {
-                    ctx.fillStyle = this.color;
-                    ctx.beginPath();
-                    ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
-                    ctx.fill();
-                }
-            }
-
-            function createParticles() {
-                const isMobile = window.innerWidth < 768;
-                const densityDivider = isMobile ? 25000 : 12000;
-                const numberOfParticles = (canvas.height * canvas.width) / densityDivider;
-                for (let i = 0; i < numberOfParticles; i++) {
-                    particlesArray.push(new Particle());
-                }
-            }
-
-            function animate() {
-                requestAnimationFrame(animate);
-                ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-                for (let i = 0; i < particlesArray.length; i++) {
-                    particlesArray[i].update();
-                    particlesArray[i].draw();
-
-                    for (let j = i; j < particlesArray.length; j++) {
-                        let dx = particlesArray[i].x - particlesArray[j].x;
-                        let dy = particlesArray[i].y - particlesArray[j].y;
-                        let distance = Math.sqrt(dx * dx + dy * dy);
-                        if (distance < 100) {
-                            ctx.beginPath();
-                            ctx.strokeStyle = isDark
-                                ? `rgba(147, 197, 253, ${(1 - distance / 100) * 0.2})`
-                                : `rgba(15, 23, 42, ${(1 - distance / 100) * 0.2})`;
-                            ctx.lineWidth = 0.5;
-                            ctx.moveTo(particlesArray[i].x, particlesArray[i].y);
-                            ctx.lineTo(particlesArray[j].x, particlesArray[j].y);
-                            ctx.stroke();
-                        }
-                    }
-                }
-
-                for (let i = 0; i < explosionsArray.length; i++) {
-                    explosionsArray[i].update();
-                    explosionsArray[i].draw();
-                    if (explosionsArray[i].size <= 0.2) {
-                        explosionsArray.splice(i, 1);
-                        i--;
-                    }
-                }
-            }
-
-            createParticles();
-            animate();
-        }
-
-        // --- Footer Expand Logic ---
-        const footerContent = document.getElementById('footerContent');
-        const footerExpandBtn = document.getElementById('footerExpandBtn');
-        const expandIcon = document.getElementById('expandIcon');
-        let isFooterExpanded = false;
-
-        function toggleFooter() {
-            if (window.innerWidth >= 768) return; // Only apply on mobile
-            isFooterExpanded = !isFooterExpanded;
-
-            if (isFooterExpanded) {
-                footerContent.classList.replace('max-h-[20px]', 'max-h-[300px]');
-                footerContent.classList.replace('opacity-40', 'opacity-100');
-                expandIcon.classList.add('rotate-180');
-                footerExpandBtn.querySelector('span').textContent = currentLang === 'en' ? 'Show less' : '隱藏內容';
-            } else {
-                footerContent.classList.replace('max-h-[300px]', 'max-h-[20px]');
-                footerContent.classList.replace('opacity-100', 'opacity-40');
-                expandIcon.classList.remove('rotate-180');
-                footerExpandBtn.querySelector('span').textContent = translations[currentLang].readMore;
-            }
-        }
-
-        footerContent.addEventListener('click', toggleFooter);
-        footerExpandBtn.addEventListener('click', toggleFooter);
-
-        window.addEventListener('resize', () => {
-            if (window.innerWidth >= 768) {
-                // Ensure desktop shows all text
-                footerContent.classList.remove('max-h-[20px]', 'max-h-[300px]');
-                footerContent.classList.replace('opacity-100', 'opacity-40'); // reset baseline opacity
-                isFooterExpanded = false;
-                expandIcon.classList.remove('rotate-180');
-            } else {
-                // Reset to mobile default
-                footerContent.classList.add(isFooterExpanded ? 'max-h-[300px]' : 'max-h-[20px]');
-            }
-        });
-
-        // --- Bus Schedule ---
-        const CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vSyxijKX2m27fSmnP5b1nEYvR3HU6lGeVbIEYbG_5bVew6rF-3VWWjYwxJbwaH8llF-msq8L20De_hJ/pub?output=csv';
-
-        const LOCATIONS = {
-            main: { en: 'Main', zh: '中央' },
-            jieren: { en: 'Jieren', zh: '介仁' },
-            jianguo: { en: 'Jianguo', zh: '建國' }
-        };
-
-        let busSchedule = {
-            'main-jieren': { from: 'main', to: 'jieren', times: [] },
-            'jieren-main': { from: 'jieren', to: 'main', times: [] },
-            'main-jianguo': { from: 'main', to: 'jianguo', times: [] },
-            'jianguo-main': { from: 'jianguo', to: 'main', times: [] },
-            'jieren-jianguo': { from: 'jieren', to: 'jianguo', times: [] },
-            'jianguo-jieren': { from: 'jianguo', to: 'jieren', times: [] }
-        };
-        let busCsvLoaded = false;
-        let busCsvError = false;
-        let busScheduleDates = {};
-        let currentBusDate = '';
-
-        let currentBusRoute = 'main-jieren';
-        let busRefreshInterval = null;
-        let isBusExpanded = false;
-
-        const busToggleBtn = document.getElementById('busToggleBtn');
-        const busContent = document.getElementById('busContent');
-        const busExpandIcon = document.getElementById('busExpandIcon');
-        const busTabs = document.getElementById('busTabs');
-        const busCountdown = document.getElementById('busCountdown');
-        const busCountdownLabel = document.getElementById('busCountdownLabel');
-        const busCountdownBox = document.getElementById('busCountdownBox');
-        const busDepartures = document.getElementById('busDepartures');
-        const busDayTypeBadge = document.getElementById('busDayTypeBadge');
-        const busNextSummary = document.getElementById('busNextSummary');
-        const busCard = document.getElementById('busCard');
-        const busIcon = document.getElementById('busIcon');
-        const busNextLabel = document.getElementById('busNextLabel');
-        const busDateTabs = document.getElementById('busDateTabs');
-
-        function getTaiwanTime() {
-            const now = new Date();
-            const utcMs = now.getTime() + now.getTimezoneOffset() * 60 * 1000;
-            return new Date(utcMs + 8 * 60 * 60 * 1000);
-        }
-
-        function getTodayDateString() {
-            const t = getTaiwanTime();
-            return `${t.getFullYear()}/${t.getMonth() + 1}/${t.getDate()}`;
-        }
-
-        function parseTime(timeStr) {
-            const [h, m] = timeStr.split(':').map(Number);
-            return h * 60 + m;
-        }
-
-        function getLocationKey(colIndex) {
-            const map = { 7: 'main', 8: 'jieren', 9: 'jianguo', 10: 'jieren', 11: 'main', 12: 'jieren', 13: 'jianguo' };
-            return map[colIndex] || null;
-        }
-
-        async function fetchBusSchedule() {
-            try {
-                const response = await fetch(CSV_URL);
-                if (!response.ok) throw new Error('HTTP ' + response.status);
-                const csvText = await response.text();
-                const lines = csvText.replace(/\r\n/g, '\n').replace(/\r/g, '\n').split('\n');
-
-                busScheduleDates = {};
-                const todayStr = getTodayDateString();
-
-                for (let i = 1; i < lines.length; i++) {
-                    const line = lines[i].trim();
-                    if (!line) continue;
-                    const cols = line.split(',');
-                    if (cols.length < 16) continue;
-
-                    const dateStr = cols[2] ? cols[2].trim() : '';
-                    if (!dateStr) continue;
-
-                    // Initialize date entry
-                    if (!busScheduleDates[dateStr]) {
-                        busScheduleDates[dateStr] = {};
-                        for (const key in busSchedule) {
-                            busScheduleDates[dateStr][key] = { from: busSchedule[key].from, to: busSchedule[key].to, times: [] };
-                        }
-                    }
-
-                    const company = cols[14] ? cols[14].trim() : '';
-                    const typeCode = cols[15] ? cols[15].trim() : '';
-                    const typeName = cols[16] ? cols[16].trim() : '';
-
-                    // Build trip sequence from columns H-N (indices 7-13)
-                    const stops = [];
-                    for (let c = 7; c <= 13; c++) {
-                        const timeVal = cols[c] ? cols[c].trim() : '';
-                        if (timeVal) {
-                            const loc = getLocationKey(c);
-                            if (loc) stops.push({ time: timeVal, location: loc });
-                        }
-                    }
-
-                    // Create directional entries from consecutive stops
-                    for (let s = 0; s < stops.length - 1; s++) {
-                        const from = stops[s].location;
-                        const to = stops[s + 1].location;
-                        if (from === to) continue;
-                        const routeKey = `${from}-${to}`;
-                        if (busScheduleDates[dateStr][routeKey]) {
-                            busScheduleDates[dateStr][routeKey].times.push({
-                                time: stops[s].time, company, typeCode, typeName, from, to
-                            });
-                        }
-                    }
-
-                    // Add indirect routes: main-jianguo and jianguo-main
-                    const hasMain = stops.some(s => s.location === 'main');
-                    const hasJianguo = stops.some(s => s.location === 'jianguo');
-                    if (hasMain && hasJianguo) {
-                        for (const stop of stops) {
-                            if (stop.location === 'main') {
-                                busScheduleDates[dateStr]['main-jianguo'].times.push({
-                                    time: stop.time, company, typeCode, typeName, from: 'main', to: 'jianguo'
-                                });
-                            }
-                            if (stop.location === 'jianguo') {
-                                busScheduleDates[dateStr]['jianguo-main'].times.push({
-                                    time: stop.time, company, typeCode, typeName, from: 'jianguo', to: 'main'
-                                });
-                            }
-                        }
-                    }
-                }
-
-                // Sort all times per date
-                for (const dateStr in busScheduleDates) {
-                    for (const key in busScheduleDates[dateStr]) {
-                        busScheduleDates[dateStr][key].times.sort((a, b) => parseTime(a.time) - parseTime(b.time));
-                    }
-                }
-
-                // Default to today if available, else first available date
-                currentBusDate = busScheduleDates[todayStr] ? todayStr : Object.keys(busScheduleDates)[0] || '';
-                setBusDate(currentBusDate, false);
-                updateBusDateTabsUI();
-
-                busCsvLoaded = true;
-                busCsvError = false;
-            } catch (err) {
-                console.error('Bus schedule fetch failed:', err);
-                busCsvError = true;
-                busCsvLoaded = true;
-            }
-        }
-
-        function setBusDate(dateStr, shouldRender = true) {
-            currentBusDate = dateStr;
-            if (busScheduleDates[dateStr]) {
-                for (const key in busSchedule) {
-                    busSchedule[key].times = busScheduleDates[dateStr][key].times.slice();
-                }
-            }
-            if (shouldRender) {
-                renderBusSchedule();
-                updateBusDateTabsUI();
-            }
-        }
-
-        function getNextBus(routeKey) {
-            const taiwanTime = getTaiwanTime();
-            const currentMinutes = taiwanTime.getHours() * 60 + taiwanTime.getMinutes();
-            const schedule = busSchedule[routeKey];
-            const times = schedule.times;
-
-            if (!times || times.length === 0) {
-                return { next: null, nextMinutes: Infinity, currentMinutes, remaining: [] };
-            }
-
-            let nextEntry = null;
-            let nextMinutes = Infinity;
-
-            for (const entry of times) {
-                const mins = parseTime(entry.time);
-                if (mins > currentMinutes && mins < nextMinutes) {
-                    nextMinutes = mins;
-                    nextEntry = entry;
-                }
-            }
-
-            const remaining = times.filter(entry => parseTime(entry.time) > currentMinutes);
-            return { next: nextEntry, nextMinutes, currentMinutes, remaining };
-        }
-
-        function formatMinutesDiff(currentMinutes, nextMinutes) {
-            if (nextMinutes === null || nextMinutes === Infinity) return null;
-            let diff = nextMinutes - currentMinutes;
-            if (diff < 0) diff += 24 * 60;
-            return diff;
-        }
-
-        function getTypeColorClass(typeCode) {
-            if (typeCode === 'S') return 'bg-blue-100 text-blue-700 dark:bg-blue-900/40 dark:text-blue-300';
-            if (typeCode === 'T') return 'bg-amber-100 text-amber-700 dark:bg-amber-900/40 dark:text-amber-300';
-            return 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300';
-        }
-
-        function getTypeLabel(typeCode, typeName) {
-            if (typeCode === 'S') return translations[currentLang].busTypeSchool || 'School Bus';
-            if (typeCode === 'T') return translations[currentLang].busTypeTaxi || 'Taxi';
-            return translations[currentLang].busTypeShuttle || 'Shuttle';
-        }
-
-        function getCompanyLabel(company) {
-            if (company === '大豐') return 'Taxi';
-            if (company === '世通') return 'Large Bus';
-            if (company === '慈大') return 'TzuChi Bus';
-            return company;
-        }
-
-        function renderBusSchedule() {
-            const route = busSchedule[currentBusRoute];
-            const times = route.times;
-            const isToday = currentBusDate === getTodayDateString();
-
-            let next = null, nextMinutes = Infinity, currentMinutes = 0;
-            if (isToday) {
-                ({ next, nextMinutes, currentMinutes } = getNextBus(currentBusRoute));
-            }
-
-            const fromName = LOCATIONS[route.from][currentLang] || LOCATIONS[route.from].en;
-            const toName = LOCATIONS[route.to][currentLang] || LOCATIONS[route.to].en;
-
-            // Show selected date
-            busDayTypeBadge.textContent = currentBusDate;
-
-            const diff = isToday ? formatMinutesDiff(currentMinutes, nextMinutes) : null;
-            const fromLabel = translations[currentLang].fromLabel || 'From';
-            const toLabel = translations[currentLang].toLabel || 'To';
-
-            // Countdown color logic
-            const countdownBox = document.getElementById('busCountdownBox');
-            if (isToday && diff !== null && next) {
-                busCountdown.textContent = String(diff);
-                busCountdownLabel.textContent = translations[currentLang].minutesUntil || 'min';
-                const minText = translations[currentLang].minutesUntil || 'min';
-                const typeLabel = getTypeLabel(next.typeCode, next.typeName);
-                busNextSummary.textContent = `${fromLabel}: ${fromName} | ${toLabel}: ${toName} | ${translations[currentLang].nextBus || 'Next'}: ${next.time} (${diff}${minText}) · ${typeLabel} · ${next.company}`;
-
-                countdownBox.className = 'rounded-xl sm:rounded-2xl p-3 sm:p-5 text-center border transition-colors duration-300 ' +
-                    (diff <= 2
-                        ? 'bg-red-50/80 dark:bg-red-900/20 border-red-200 dark:border-red-800/50'
-                        : diff <= 5
-                        ? 'bg-amber-50/80 dark:bg-amber-900/20 border-amber-200 dark:border-amber-800/50'
-                        : 'bg-emerald-50/80 dark:bg-emerald-900/20 border-emerald-200 dark:border-emerald-800/50');
-                busCountdown.className = 'text-2xl sm:text-4xl font-black tracking-tight transition-colors duration-300 ' +
-                    (diff <= 2
-                        ? 'text-red-700 dark:text-red-300'
-                        : diff <= 5
-                        ? 'text-amber-700 dark:text-amber-300'
-                        : 'text-emerald-700 dark:text-emerald-300');
-                busCountdownLabel.className = 'text-[10px] sm:text-xs mt-1 transition-colors duration-300 ' +
-                    (diff <= 2
-                        ? 'text-red-600 dark:text-red-400'
-                        : diff <= 5
-                        ? 'text-amber-600 dark:text-amber-400'
-                        : 'text-emerald-600 dark:text-emerald-400');
-
-                // Update bus card border, icon, and label colors
-                busCard.style.borderColor = diff <= 2 ? '#ef4444' : diff <= 5 ? '#eab308' : '#10b981';
-                busIcon.style.color = diff <= 2 ? '#f87171' : diff <= 5 ? '#facc15' : '#34d399';
-                busNextLabel.style.color = diff <= 2 ? '#f87171' : diff <= 5 ? '#facc15' : '#34d399';
-            } else {
-                busCountdown.textContent = '--';
-                const fallbackText = !isToday
-                    ? (translations[currentLang].scheduleForDate || 'Schedule') + ': ' + currentBusDate
-                    : busCsvError
-                    ? (translations[currentLang].busError || 'Failed to load schedule')
-                    : (translations[currentLang].noMoreBuses || 'No more buses today');
-                busCountdownLabel.textContent = fallbackText;
-                busNextSummary.textContent = `${fromLabel}: ${fromName} | ${toLabel}: ${toName} | ${fallbackText}`;
-                countdownBox.className = 'bg-gray-50/80 dark:bg-gray-900/20 border border-gray-200 dark:border-gray-700/50 rounded-xl sm:rounded-2xl p-3 sm:p-5 text-center transition-colors duration-300';
-                busCountdown.className = 'text-2xl sm:text-4xl font-black text-gray-700 dark:text-gray-300 tracking-tight transition-colors duration-300';
-                busCountdownLabel.className = 'text-[10px] sm:text-xs text-gray-600 dark:text-gray-400 mt-1 transition-colors duration-300';
-                busCard.style.borderColor = '';
-                busIcon.style.color = '';
-                busNextLabel.style.color = '';
-            }
-
-            while (busDepartures.firstChild) {
-                busDepartures.removeChild(busDepartures.firstChild);
-            }
-            if (times && times.length > 0) {
-                times.forEach(entry => {
-                    const tMins = parseTime(entry.time);
-                    const isPast = isToday && tMins <= currentMinutes;
-                    const isNext = isToday && next && entry.time === next.time && entry.company === next.company && entry.typeCode === next.typeCode;
-                    const el = document.createElement('div');
-                    el.className = `flex flex-col items-center justify-center px-1 py-1 sm:px-2 sm:py-1.5 rounded-lg text-[10px] sm:text-xs font-medium transition-colors gap-0.5
-                        ${isNext ? 'bg-emerald-100 dark:bg-emerald-900/40 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800/50 font-bold' :
-                        isPast ? 'bg-gray-50 dark:bg-gray-800/30 text-gray-400 dark:text-gray-600 line-through opacity-60' :
-                        'bg-gray-100 dark:bg-gray-800/50 text-gray-700 dark:text-gray-300 border border-gray-200 dark:border-gray-700/50'}`;
-                    const typeColor = getTypeColorClass(entry.typeCode);
-                    const typeLabel = getTypeLabel(entry.typeCode, entry.typeName);
-                    const companyLabel = getCompanyLabel(entry.company);
-                    const timeSpan = document.createElement('span');
-                    timeSpan.className = 'font-bold text-xs sm:text-sm leading-tight';
-                    timeSpan.textContent = entry.time;
-
-                    const infoDiv = document.createElement('div');
-                    infoDiv.className = 'flex items-center gap-0.5 leading-tight';
-                    infoDiv.title = `${typeLabel} · ${entry.company}`;
-
-                    const typeBadge = document.createElement('span');
-                    typeBadge.className = `px-1 rounded text-[10px] sm:text-xs font-bold ${typeColor}`;
-                    typeBadge.textContent = entry.typeCode || '?';
-
-                    const companySpan = document.createElement('span');
-                    companySpan.className = 'text-[10px] sm:text-xs text-gray-500 dark:text-gray-400';
-                    companySpan.textContent = companyLabel;
-
-                    infoDiv.appendChild(typeBadge);
-                    infoDiv.appendChild(companySpan);
-                    el.appendChild(timeSpan);
-                    el.appendChild(infoDiv);
-                    busDepartures.appendChild(el);
-                });
-            } else {
-                const emptyMsg = document.createElement('p');
-                emptyMsg.className = 'col-span-full text-center text-[10px] sm:text-xs text-gray-400 dark:text-gray-500 py-2';
-                const hasScheduleForDate = busScheduleDates[currentBusDate] !== undefined;
-                if (busCsvError) {
-                    emptyMsg.textContent = translations[currentLang].busError || 'Failed to load schedule';
-                } else if (!hasScheduleForDate) {
-                    emptyMsg.textContent = translations[currentLang].noBusSchedule || 'No bus schedule';
-                } else if (busCsvLoaded) {
-                    emptyMsg.textContent = translations[currentLang].noMoreBuses || 'No service today';
-                } else {
-                    emptyMsg.textContent = translations[currentLang].busLoading || 'Loading...';
-                }
-                busDepartures.appendChild(emptyMsg);
-            }
-        }
-
-        function getDateStringFromOffset(daysOffset) {
-            const t = getTaiwanTime();
-            const d = new Date(t.getFullYear(), t.getMonth(), t.getDate() + daysOffset);
-            return `${d.getFullYear()}/${d.getMonth() + 1}/${d.getDate()}`;
-        }
-
-        function updateBusDateTabsUI() {
-            const todayStr = getTodayDateString();
-            const tomorrowStr = getDateStringFromOffset(1);
-            const dayAfterStr = getDateStringFromOffset(2);
-
-            // Build list of next 3 days that have schedule data
-            const targetDates = [todayStr, tomorrowStr, dayAfterStr].filter(d => busScheduleDates[d]);
-            const dateButtons = busDateTabs.querySelectorAll('.bus-date-tab');
-
-            dateButtons.forEach((btn, index) => {
-                const dateStr = targetDates[index];
-                if (dateStr) {
-                    btn.style.display = '';
-                    let label;
-                    if (dateStr === todayStr) {
-                        label = translations[currentLang].today || 'Today';
-                    } else if (dateStr === tomorrowStr) {
-                        label = translations[currentLang].tomorrow || 'Tomorrow';
-                    } else {
-                        const parts = dateStr.split('/');
-                        label = parts.length >= 3 ? `${parts[1]}/${parts[2]}` : dateStr;
-                    }
-                    btn.textContent = label;
-                    btn.dataset.dateValue = dateStr;
-                    const isActive = dateStr === currentBusDate;
-                    btn.className = isActive
-                        ? 'bus-date-tab flex-1 px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-[10px] sm:text-xs font-semibold transition-all bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800/50 focus:outline-none focus:ring-2 focus:ring-emerald-500'
-                        : 'bus-date-tab flex-1 px-2 py-1 sm:px-3 sm:py-1.5 rounded-lg text-[10px] sm:text-xs font-semibold transition-all bg-gray-100 text-gray-600 dark:bg-gray-800/60 dark:text-gray-400 border border-gray-200 dark:border-gray-700/50 hover:bg-gray-200 dark:hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-emerald-500';
-                } else {
-                    btn.style.display = 'none';
-                }
-            });
-        }
-
-        function setBusRoute(routeKey) {
-            currentBusRoute = routeKey;
-            busTabs.querySelectorAll('.bus-tab').forEach(btn => {
-                const isActive = btn.dataset.route === routeKey;
-                btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
-                if (isActive) {
-                    btn.className = 'bus-tab flex-1 min-w-[80px] px-2 py-1.5 sm:px-3 sm:py-2 rounded-lg text-[10px] sm:text-xs font-semibold transition-all bg-emerald-100 text-emerald-800 dark:bg-emerald-900/40 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800/50 focus:outline-none focus:ring-2 focus:ring-emerald-500';
-                } else {
-                    btn.className = 'bus-tab flex-1 min-w-[80px] px-2 py-1.5 sm:px-3 sm:py-2 rounded-lg text-[10px] sm:text-xs font-semibold transition-all bg-gray-100 text-gray-600 dark:bg-gray-800/60 dark:text-gray-400 border border-gray-200 dark:border-gray-700/50 hover:bg-gray-200 dark:hover:bg-gray-700 focus:outline-none focus:ring-2 focus:ring-emerald-500';
-                }
-            });
-            renderBusSchedule();
-        }
-
-        function toggleBus() {
-            isBusExpanded = !isBusExpanded;
-            if (isBusExpanded) {
-                busContent.classList.remove('hidden');
-                busExpandIcon.classList.add('rotate-180');
-                if (!busRefreshInterval) {
-                    busRefreshInterval = setInterval(renderBusSchedule, 60000);
-                }
-                renderBusSchedule();
-            } else {
-                busContent.classList.add('hidden');
-                busExpandIcon.classList.remove('rotate-180');
-                if (busRefreshInterval) {
-                    clearInterval(busRefreshInterval);
-                    busRefreshInterval = null;
-                }
-            }
-        }
-
-        busToggleBtn.addEventListener('click', toggleBus);
-
-        busTabs.addEventListener('click', (e) => {
-            const btn = e.target.closest('.bus-tab');
-            if (!btn) return;
-            setBusRoute(btn.dataset.route);
-        });
-
-        busDateTabs.addEventListener('click', (e) => {
-            const btn = e.target.closest('.bus-date-tab');
-            if (!btn) return;
-            const dateStr = btn.dataset.dateValue;
-            if (dateStr && dateStr !== currentBusDate) {
-                setBusDate(dateStr);
-            }
-        });
-
-        // --- Initialization ---
-        window.onload = async () => {
-            if (isDark) {
-                htmlRoot.classList.add('dark');
-                iconSun.classList.add('hidden');
-                iconMoon.classList.remove('hidden');
-            } else {
-                htmlRoot.classList.remove('dark');
-                iconSun.classList.remove('hidden');
-                iconMoon.classList.add('hidden');
-            }
-            updateLanguage();
-            fetchStats();
-            initCanvas();
-            await fetchBusSchedule();
-            if (isBusExpanded) {
-                renderBusSchedule();
-            }
-        };
-    </script>
+    <script src="/app.js"></script>
+    <script src="/menu.js"></script>
 </body>
 
 </html>
